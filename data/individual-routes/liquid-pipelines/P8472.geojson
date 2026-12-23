@@ -1,0 +1,85 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ProjectID": "P8472",
+    "PipelineName": "Samaria\u2013Detroit Oil Pipeline",
+    "SegmentName": "",
+    "source": "Michigan crude oil transmission pipeline map",
+    "source_url": "https://services3.arcgis.com/943LBv9FP414WfDO/arcgis/rest/services/LIQUID_TRANSMISSION_PIPELINES_CRUDE_SIMPLE_MI/FeatureServer/15",
+    "source_saved": "2026-12-23"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -83.177966,
+      42.276274
+     ],
+     [
+      -83.229389,
+      42.208327
+     ],
+     [
+      -83.229392,
+      42.13837
+     ],
+     [
+      -83.236613,
+      42.123106
+     ],
+     [
+      -83.363575,
+      42.068581
+     ],
+     [
+      -83.381447,
+      42.038843
+     ],
+     [
+      -83.397219,
+      41.99743
+     ],
+     [
+      -83.427438,
+      41.973446
+     ],
+     [
+      -83.492932,
+      41.916673
+     ],
+     [
+      -83.560714,
+      41.850613
+     ],
+     [
+      -83.567938,
+      41.828996
+     ],
+     [
+      -83.571862,
+      41.818636
+     ],
+     [
+      -83.584534,
+      41.813561
+     ],
+     [
+      -83.593376,
+      41.811489
+     ],
+     [
+      -83.597237,
+      41.808735
+     ],
+     [
+      -83.600877,
+      41.802256
+     ]
+    ]
+   }
+  }
+ ]
+}

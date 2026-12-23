@@ -1,0 +1,93 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ProjectID": "P8422",
+    "PipelineName": "Liberty Bridge Oil Pipeline",
+    "SegmentName": "",
+    "source": "Liberty Bridge project map, published by the company in September 2026",
+    "source_url": "https://libertybridgepipeline.com/wp-content/uploads/2026/09/Liberty-Bridge-Project-Map2.pdf",
+    "source_saved": "2026-12-23"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -104.811995,
+      42.14937
+     ],
+     [
+      -104.599866,
+      41.989969
+     ],
+     [
+      -104.565084,
+      41.892772
+     ],
+     [
+      -104.485344,
+      41.77595
+     ],
+     [
+      -104.497614,
+      41.595468
+     ],
+     [
+      -104.503491,
+      40.817749
+     ],
+     [
+      -104.434068,
+      40.765195
+     ],
+     [
+      -104.389456,
+      40.651273
+     ],
+     [
+      -103.789276,
+      40.124911
+     ],
+     [
+      -103.766419,
+      39.751228
+     ],
+     [
+      -102.325258,
+      39.205113
+     ],
+     [
+      -101.466056,
+      38.951211
+     ],
+     [
+      -100.515107,
+      38.515389
+     ],
+     [
+      -98.394396,
+      37.764218
+     ],
+     [
+      -97.1835,
+      36.708649
+     ],
+     [
+      -97.137253,
+      36.572973
+     ],
+     [
+      -96.970835,
+      36.456312
+     ],
+     [
+      -96.635405,
+      36.100647
+     ]
+    ]
+   }
+  }
+ ]
+}

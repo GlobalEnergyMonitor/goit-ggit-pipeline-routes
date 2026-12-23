@@ -1,0 +1,41 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ProjectID": "P8485",
+    "PipelineName": "TexNew Mex Oil Pipeline",
+    "SegmentName": "",
+    "source": "U.S. Energy Information Administration crude oil trunk pipeline map",
+    "source_url": "https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/Crude_Oil_Trunk_Pipelines_1/FeatureServer/0",
+    "source_saved": "2026-12-23"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -103.981176,
+      33.051467
+     ],
+     [
+      -104.832645,
+      34.014847
+     ],
+     [
+      -106.190159,
+      35.077202
+     ],
+     [
+      -107.218325,
+      35.829428
+     ],
+     [
+      -107.619955,
+      36.047179
+     ]
+    ]
+   }
+  }
+ ]
+}

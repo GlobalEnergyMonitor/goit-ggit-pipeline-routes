@@ -1,0 +1,41 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ProjectID": "P8420",
+    "PipelineName": "Kiantone Oil Pipeline",
+    "SegmentName": "",
+    "source": "U.S. Energy Information Administration crude oil trunk pipeline map",
+    "source_url": "https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/Crude_Oil_Trunk_Pipelines_1/FeatureServer/0",
+    "source_saved": "2026-12-23"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -79.120216,
+      41.828884
+     ],
+     [
+      -78.840874,
+      42.547214
+     ],
+     [
+      -78.823137,
+      42.863458
+     ],
+     [
+      -78.8582,
+      42.996055
+     ],
+     [
+      -79.014377,
+      43.000813
+     ]
+    ]
+   }
+  }
+ ]
+}

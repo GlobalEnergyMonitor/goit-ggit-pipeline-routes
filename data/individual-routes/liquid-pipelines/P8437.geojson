@@ -1,0 +1,65 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ProjectID": "P8437",
+    "PipelineName": "Magnolia Oil Pipeline",
+    "SegmentName": "",
+    "source": "U.S. Energy Information Administration crude oil trunk pipeline map",
+    "source_url": "https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/Crude_Oil_Trunk_Pipelines_1/FeatureServer/0",
+    "source_saved": "2026-12-23"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -93.677477,
+      32.354781
+     ],
+     [
+      -93.669886,
+      32.405068
+     ],
+     [
+      -93.633451,
+      32.446073
+     ],
+     [
+      -93.617933,
+      32.532011
+     ],
+     [
+      -93.510652,
+      32.590583
+     ],
+     [
+      -93.189485,
+      32.781389
+     ],
+     [
+      -93.167219,
+      32.889106
+     ],
+     [
+      -93.151892,
+      32.90763
+     ],
+     [
+      -93.153803,
+      32.982064
+     ],
+     [
+      -93.139625,
+      32.984809
+     ],
+     [
+      -93.146977,
+      33.246457
+     ]
+    ]
+   }
+  }
+ ]
+}

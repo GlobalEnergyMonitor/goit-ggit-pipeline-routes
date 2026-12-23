@@ -1,0 +1,73 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ProjectID": "P8499",
+    "PipelineName": "Whites City Oil Pipeline",
+    "SegmentName": "",
+    "source": "U.S. Census Bureau place points, 2024 gazetteer",
+    "source_url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip",
+    "source_saved": "2026-12-23"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -104.135759,
+      32.064421
+     ],
+     [
+      -104.159636,
+      32.130096
+     ],
+     [
+      -104.183547,
+      32.195766
+     ],
+     [
+      -104.207492,
+      32.26143
+     ],
+     [
+      -104.231472,
+      32.327089
+     ],
+     [
+      -104.255487,
+      32.392743
+     ],
+     [
+      -104.279536,
+      32.458392
+     ],
+     [
+      -104.30362,
+      32.524036
+     ],
+     [
+      -104.32774,
+      32.589674
+     ],
+     [
+      -104.351894,
+      32.655307
+     ],
+     [
+      -104.376084,
+      32.720934
+     ],
+     [
+      -104.400309,
+      32.786556
+     ],
+     [
+      -104.42457,
+      32.852173
+     ]
+    ]
+   }
+  }
+ ]
+}

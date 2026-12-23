@@ -1,0 +1,89 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ProjectID": "P8496",
+    "PipelineName": "Western Oklahoma Oil Pipeline",
+    "SegmentName": "",
+    "source": "U.S. Census Bureau place points, 2024 gazetteer",
+    "source_url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip",
+    "source_saved": "2026-12-23"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -99.92361,
+      35.649812
+     ],
+     [
+      -99.852531,
+      35.685562
+     ],
+     [
+      -99.781389,
+      35.72127
+     ],
+     [
+      -99.710183,
+      35.756936
+     ],
+     [
+      -99.638913,
+      35.79256
+     ],
+     [
+      -99.56758,
+      35.828141
+     ],
+     [
+      -99.496183,
+      35.863679
+     ],
+     [
+      -99.424723,
+      35.899175
+     ],
+     [
+      -99.353199,
+      35.934628
+     ],
+     [
+      -99.28161,
+      35.970038
+     ],
+     [
+      -99.209958,
+      36.005405
+     ],
+     [
+      -99.138242,
+      36.040729
+     ],
+     [
+      -99.066462,
+      36.07601
+     ],
+     [
+      -98.994618,
+      36.111247
+     ],
+     [
+      -98.92271,
+      36.146442
+     ],
+     [
+      -98.850737,
+      36.181593
+     ],
+     [
+      -98.7787,
+      36.2167
+     ]
+    ]
+   }
+  }
+ ]
+}

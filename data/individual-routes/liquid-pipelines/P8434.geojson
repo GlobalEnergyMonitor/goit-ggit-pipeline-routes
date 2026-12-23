@@ -1,0 +1,45 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ProjectID": "P8434",
+    "PipelineName": "M-70 Oil Pipeline",
+    "SegmentName": "",
+    "source": "U.S. Energy Information Administration crude oil trunk pipeline map",
+    "source_url": "https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/Crude_Oil_Trunk_Pipelines_1/FeatureServer/0",
+    "source_saved": "2026-12-23"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -118.885536,
+      34.855958
+     ],
+     [
+      -118.867728,
+      34.834451
+     ],
+     [
+      -118.594425,
+      34.435979
+     ],
+     [
+      -118.473342,
+      34.298919
+     ],
+     [
+      -118.473338,
+      34.087178
+     ],
+     [
+      -118.333138,
+      33.852966
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ProjectID": "P8502",
+    "PipelineName": "Wink to Crane Oil Pipeline",
+    "SegmentName": "",
+    "source": "U.S. Census Bureau place points, 2024 gazetteer",
+    "source_url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip",
+    "source_saved": "2026-12-23"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -103.154117,
+      31.754497
+     ],
+     [
+      -103.080782,
+      31.721733
+     ],
+     [
+      -103.007499,
+      31.688927
+     ],
+     [
+      -102.934268,
+      31.656079
+     ],
+     [
+      -102.861088,
+      31.623189
+     ],
+     [
+      -102.78796,
+      31.590256
+     ],
+     [
+      -102.714883,
+      31.557282
+     ],
+     [
+      -102.641857,
+      31.524265
+     ],
+     [
+      -102.568883,
+      31.491207
+     ],
+     [
+      -102.495961,
+      31.458107
+     ],
+     [
+      -102.423089,
+      31.424965
+     ],
+     [
+      -102.350269,
+      31.391782
+     ]
+    ]
+   }
+  }
+ ]
+}

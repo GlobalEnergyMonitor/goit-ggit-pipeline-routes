@@ -1,0 +1,49 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ProjectID": "P8407",
+    "PipelineName": "CountryMark Enfield to Mount Vernon Oil Pipeline",
+    "SegmentName": "",
+    "source": "U.S. Census Bureau place points, 2024 gazetteer",
+    "source_url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip",
+    "source_saved": "2026-12-23"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -88.338107,
+      38.100875
+     ],
+     [
+      -88.264263,
+      38.073676
+     ],
+     [
+      -88.190473,
+      38.046431
+     ],
+     [
+      -88.116738,
+      38.01914
+     ],
+     [
+      -88.043057,
+      37.991802
+     ],
+     [
+      -87.969432,
+      37.964418
+     ],
+     [
+      -87.895861,
+      37.936988
+     ]
+    ]
+   }
+  }
+ ]
+}
