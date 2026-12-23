@@ -1,0 +1,61 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ProjectID": "P8425",
+    "PipelineName": "Line 200 Oil Pipeline",
+    "SegmentName": "",
+    "source": "U.S. Energy Information Administration crude oil trunk pipeline map",
+    "source_url": "https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/Crude_Oil_Trunk_Pipelines_1/FeatureServer/0",
+    "source_saved": "2026-12-23"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -122.24239,
+      38.040332
+     ],
+     [
+      -122.117574,
+      37.99048
+     ],
+     [
+      -122.034729,
+      37.996194
+     ],
+     [
+      -121.589495,
+      37.758309
+     ],
+     [
+      -121.157844,
+      37.434253
+     ],
+     [
+      -121.036528,
+      37.087528
+     ],
+     [
+      -120.269194,
+      36.282278
+     ],
+     [
+      -120.252511,
+      36.148819
+     ],
+     [
+      -120.126724,
+      35.963983
+     ],
+     [
+      -119.974492,
+      35.672699
+     ]
+    ]
+   }
+  }
+ ]
+}

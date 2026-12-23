@@ -1,0 +1,69 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ProjectID": "P8479",
+    "PipelineName": "Southern Illinois Connector Oil Pipeline",
+    "SegmentName": "",
+    "source": "U.S. Census Bureau place points, 2024 gazetteer",
+    "source_url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip",
+    "source_saved": "2026-12-23"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -90.077644,
+      38.86327
+     ],
+     [
+      -89.988264,
+      38.853684
+     ],
+     [
+      -89.898909,
+      38.84403
+     ],
+     [
+      -89.809578,
+      38.834307
+     ],
+     [
+      -89.720271,
+      38.824516
+     ],
+     [
+      -89.630988,
+      38.814656
+     ],
+     [
+      -89.541731,
+      38.804729
+     ],
+     [
+      -89.452498,
+      38.794733
+     ],
+     [
+      -89.36329,
+      38.784669
+     ],
+     [
+      -89.274107,
+      38.774537
+     ],
+     [
+      -89.18495,
+      38.764337
+     ],
+     [
+      -89.095818,
+      38.754069
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ProjectID": "P8413",
+    "PipelineName": "Front Range Oil Pipeline",
+    "SegmentName": "",
+    "source": "U.S. Energy Information Administration crude oil trunk pipeline map",
+    "source_url": "https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/Crude_Oil_Trunk_Pipelines_1/FeatureServer/0",
+    "source_saved": "2026-12-23"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -112.135424,
+      48.992314
+     ],
+     [
+      -112.164358,
+      48.980032
+     ],
+     [
+      -112.190406,
+      48.860833
+     ],
+     [
+      -112.242343,
+      48.821254
+     ],
+     [
+      -112.35587,
+      48.714383
+     ],
+     [
+      -112.116679,
+      48.236256
+     ],
+     [
+      -111.917409,
+      48.19386
+     ],
+     [
+      -111.287129,
+      47.553802
+     ],
+     [
+      -111.050955,
+      47.525133
+     ],
+     [
+      -110.060607,
+      46.994858
+     ],
+     [
+      -109.410534,
+      46.086568
+     ],
+     [
+      -108.771337,
+      45.657145
+     ]
+    ]
+   }
+  }
+ ]
+}

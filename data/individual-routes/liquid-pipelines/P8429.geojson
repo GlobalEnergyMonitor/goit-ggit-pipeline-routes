@@ -1,0 +1,41 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ProjectID": "P8429",
+    "PipelineName": "Line O Oil Pipeline",
+    "SegmentName": "",
+    "source": "U.S. Energy Information Administration crude oil trunk pipeline map",
+    "source_url": "https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/Crude_Oil_Trunk_Pipelines_1/FeatureServer/0",
+    "source_saved": "2026-12-23"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -101.356851,
+      35.689893
+     ],
+     [
+      -101.108638,
+      35.494363
+     ],
+     [
+      -99.367321,
+      35.444111
+     ],
+     [
+      -98.417697,
+      35.645153
+     ],
+     [
+      -96.816183,
+      35.984223
+     ]
+    ]
+   }
+  }
+ ]
+}

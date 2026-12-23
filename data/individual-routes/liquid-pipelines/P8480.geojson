@@ -1,0 +1,37 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ProjectID": "P8480",
+    "PipelineName": "St. James-Garyville Oil Pipeline",
+    "SegmentName": "",
+    "source": "U.S. Census Bureau place points, 2024 gazetteer",
+    "source_url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip",
+    "source_saved": "2026-12-23"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -90.850881,
+      30.018643
+     ],
+     [
+      -90.778853,
+      30.034377
+     ],
+     [
+      -90.706802,
+      30.050072
+     ],
+     [
+      -90.634729,
+      30.065727
+     ]
+    ]
+   }
+  }
+ ]
+}

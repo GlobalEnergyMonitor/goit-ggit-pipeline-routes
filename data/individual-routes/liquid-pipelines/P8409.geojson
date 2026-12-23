@@ -1,0 +1,49 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ProjectID": "P8409",
+    "PipelineName": "Cushing\u2013Ponca City Oil Pipeline",
+    "SegmentName": "",
+    "source": "U.S. Energy Information Administration crude oil trunk pipeline map",
+    "source_url": "https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/Crude_Oil_Trunk_Pipelines_1/FeatureServer/0",
+    "source_saved": "2026-12-23"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -97.079221,
+      36.676047
+     ],
+     [
+      -97.136087,
+      36.638493
+     ],
+     [
+      -97.115774,
+      36.38925
+     ],
+     [
+      -97.058141,
+      36.289352
+     ],
+     [
+      -96.919822,
+      36.151033
+     ],
+     [
+      -96.816082,
+      35.978134
+     ],
+     [
+      -96.731554,
+      35.943554
+     ]
+    ]
+   }
+  }
+ ]
+}

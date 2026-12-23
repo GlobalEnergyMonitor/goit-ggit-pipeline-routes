@@ -1,0 +1,37 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ProjectID": "P8436",
+    "PipelineName": "M55 Oil Pipeline",
+    "SegmentName": "",
+    "source": "U.S. Energy Information Administration crude oil trunk pipeline map",
+    "source_url": "https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/Crude_Oil_Trunk_Pipelines_1/FeatureServer/0",
+    "source_saved": "2026-12-23"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -119.742059,
+      35.608792
+     ],
+     [
+      -119.673805,
+      35.425751
+     ],
+     [
+      -119.473151,
+      35.115073
+     ],
+     [
+      -119.425914,
+      35.11016
+     ]
+    ]
+   }
+  }
+ ]
+}

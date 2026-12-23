@@ -1,0 +1,41 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ProjectID": "P8444",
+    "PipelineName": "Midway Oil Pipeline",
+    "SegmentName": "",
+    "source": "U.S. Energy Information Administration crude oil trunk pipeline map",
+    "source_url": "https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/Crude_Oil_Trunk_Pipelines_1/FeatureServer/0",
+    "source_saved": "2026-12-23"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -95.928969,
+      37.04152
+     ],
+     [
+      -95.918061,
+      36.871076
+     ],
+     [
+      -96.002894,
+      36.768023
+     ],
+     [
+      -95.984029,
+      36.557908
+     ],
+     [
+      -96.73938,
+      35.953369
+     ]
+    ]
+   }
+  }
+ ]
+}

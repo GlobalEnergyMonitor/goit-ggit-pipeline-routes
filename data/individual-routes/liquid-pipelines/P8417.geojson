@@ -1,0 +1,41 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ProjectID": "P8417",
+    "PipelineName": "Hobbs\u2013Lovington Oil Pipeline",
+    "SegmentName": "",
+    "source": "U.S. Census Bureau place points, 2024 gazetteer",
+    "source_url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip",
+    "source_saved": "2026-12-23"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -103.160588,
+      32.729089
+     ],
+     [
+      -103.207662,
+      32.782961
+     ],
+     [
+      -103.254793,
+      32.836814
+     ],
+     [
+      -103.30198,
+      32.890649
+     ],
+     [
+      -103.349225,
+      32.944466
+     ]
+    ]
+   }
+  }
+ ]
+}

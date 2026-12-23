@@ -1,0 +1,97 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ProjectID": "P8495",
+    "PipelineName": "West Texas Gulf Oil Pipeline",
+    "SegmentName": "",
+    "source": "U.S. Energy Information Administration crude oil trunk pipeline map",
+    "source_url": "https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/Crude_Oil_Trunk_Pipelines_1/FeatureServer/0",
+    "source_saved": "2026-12-23"
+   },
+   "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+     [
+      [
+       -94.002702,
+       29.987375
+      ],
+      [
+       -94.059968,
+       29.991957
+      ],
+      [
+       -94.107032,
+       29.976499
+      ],
+      [
+       -94.383122,
+       30.132654
+      ],
+      [
+       -94.488718,
+       30.22223
+      ],
+      [
+       -95.420865,
+       31.041184
+      ],
+      [
+       -96.505572,
+       31.858118
+      ],
+      [
+       -97.081141,
+       32.057285
+      ],
+      [
+       -98.097022,
+       32.400817
+      ],
+      [
+       -98.72925,
+       32.504733
+      ],
+      [
+       -99.811827,
+       32.383486
+      ],
+      [
+       -100.276188,
+       32.472365
+      ],
+      [
+       -100.420824,
+       32.43749
+      ],
+      [
+       -100.833916,
+       32.528925
+      ]
+     ],
+     [
+      [
+       -96.399457,
+       31.786137
+      ],
+      [
+       -95.137489,
+       32.566225
+      ],
+      [
+       -95.009388,
+       32.553675
+      ],
+      [
+       -94.837628,
+       32.482432
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

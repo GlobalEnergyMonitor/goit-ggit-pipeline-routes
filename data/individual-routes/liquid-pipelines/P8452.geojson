@@ -1,0 +1,61 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ProjectID": "P8452",
+    "PipelineName": "Oklahoma Mainline Oil Pipeline",
+    "SegmentName": "",
+    "source": "U.S. Energy Information Administration crude oil trunk pipeline map",
+    "source_url": "https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/Crude_Oil_Trunk_Pipelines_1/FeatureServer/0",
+    "source_saved": "2026-12-23"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -97.079748,
+      36.676228
+     ],
+     [
+      -97.263316,
+      36.600485
+     ],
+     [
+      -97.347171,
+      36.303878
+     ],
+     [
+      -97.364601,
+      36.214239
+     ],
+     [
+      -97.376582,
+      35.800085
+     ],
+     [
+      -97.419755,
+      35.434626
+     ],
+     [
+      -97.537442,
+      35.137489
+     ],
+     [
+      -97.60926,
+      34.865296
+     ],
+     [
+      -98.006918,
+      34.380318
+     ],
+     [
+      -98.492396,
+      33.937588
+     ]
+    ]
+   }
+  }
+ ]
+}

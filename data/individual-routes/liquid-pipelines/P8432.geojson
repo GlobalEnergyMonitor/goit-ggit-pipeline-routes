@@ -1,0 +1,77 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ProjectID": "P8432",
+    "PipelineName": "Lovington\u2013Artesia Oil Pipeline",
+    "SegmentName": "8-inch Line",
+    "source": "U.S. Census Bureau place points, 2024 gazetteer",
+    "source_url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip",
+    "source_saved": "2026-12-23"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -103.349225,
+      32.944466
+     ],
+     [
+      -103.432022,
+      32.937695
+     ],
+     [
+      -103.514806,
+      32.930869
+     ],
+     [
+      -103.597578,
+      32.923989
+     ],
+     [
+      -103.680337,
+      32.917054
+     ],
+     [
+      -103.763082,
+      32.910064
+     ],
+     [
+      -103.845815,
+      32.903019
+     ],
+     [
+      -103.928534,
+      32.895919
+     ],
+     [
+      -104.011241,
+      32.888765
+     ],
+     [
+      -104.093934,
+      32.881556
+     ],
+     [
+      -104.176613,
+      32.874292
+     ],
+     [
+      -104.259279,
+      32.866974
+     ],
+     [
+      -104.341931,
+      32.859601
+     ],
+     [
+      -104.42457,
+      32.852173
+     ]
+    ]
+   }
+  }
+ ]
+}

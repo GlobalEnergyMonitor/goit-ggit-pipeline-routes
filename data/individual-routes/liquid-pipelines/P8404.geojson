@@ -1,0 +1,37 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ProjectID": "P8404",
+    "PipelineName": "Chicap Oil Pipeline",
+    "SegmentName": "",
+    "source": "U.S. Energy Information Administration crude oil trunk pipeline map",
+    "source_url": "https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/Crude_Oil_Trunk_Pipelines_1/FeatureServer/0",
+    "source_saved": "2026-12-23"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -89.0953,
+      38.7553
+     ],
+     [
+      -88.463126,
+      40.426912
+     ],
+     [
+      -88.128952,
+      41.144226
+     ],
+     [
+      -88.015125,
+      41.596396
+     ]
+    ]
+   }
+  }
+ ]
+}
