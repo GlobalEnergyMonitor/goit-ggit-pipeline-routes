@@ -159,7 +159,7 @@ BIG_JUMP_HIGH_KM = 75.0    # high-accuracy: WARN, unusually long for a detailed 
 GEOCODE_FAR_KM = 50.0      # geocoded DB location this far from endpoint -> WARN
 SHRINK_RATIO = 0.5         # UPDATE shorter than this share of the repo route -> WARN
 
-# Map visibility -- mirrors the row filter in goit-ggit-data-ops
+# Map visibility -- mirrors the row filter in oil-gas-data-ops
 # releases/downloads/pipeline_exports.py (fetch_pipeline_data +
 # enforce_no_route_null_geometry), which builds ggit/goit_map_latest.geojson
 # for the interim maps. A merged route whose tracker row fails these never
