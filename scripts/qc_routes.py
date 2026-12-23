@@ -177,7 +177,7 @@ MAP_FUELS = {  # fuel folder -> Fuel values the matching map build keeps
     "gas-pipelines": set(GAS_FUEL_OPTIONS),                 # --pipeline-type Gas
     "liquid-pipelines": set(OIL_NGL_COMBINED) | {"CO2"},    # --pipeline-type Oil-NGL
 }
-# Status values the interim map's filter panel knows (goit-ggit-interim-maps
+# Status values the interim map's filter panel knows (oil-and-gas-maps
 # trackers/*/config.js `filters`); anything else is filtered out on load.
 MAP_STATUSES = {"operating", "construction", "proposed", "shelved", "mothballed",
                 "cancelled", "retired", "idle", "mixed status"}
