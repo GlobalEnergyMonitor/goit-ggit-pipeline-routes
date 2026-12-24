@@ -1,0 +1,69 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ProjectID": "P8608",
+    "PipelineName": "Sunoco Montello-Buffalo Products Pipeline",
+    "SegmentName": "",
+    "source": "U.S. Energy Information Administration petroleum products pipeline map",
+    "source_url": "https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/Petroleum_Products_Pipelines_1/FeatureServer/0",
+    "source_saved": "2026-12-23"
+   },
+   "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+     [
+      [
+       -77.827532,
+       42.947986
+      ],
+      [
+       -78.924873,
+       42.992007
+      ]
+     ],
+     [
+      [
+       -76.034745,
+       40.324575
+      ],
+      [
+       -76.729625,
+       40.898284
+      ],
+      [
+       -76.951582,
+       41.232895
+      ],
+      [
+       -76.874846,
+       41.616944
+      ],
+      [
+       -76.896674,
+       42.005606
+      ],
+      [
+       -76.960234,
+       42.128825
+      ],
+      [
+       -77.626016,
+       42.598546
+      ],
+      [
+       -77.827532,
+       42.947986
+      ],
+      [
+       -77.667713,
+       43.146182
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

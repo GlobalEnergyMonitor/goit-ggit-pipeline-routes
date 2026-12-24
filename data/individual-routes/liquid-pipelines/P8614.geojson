@@ -1,0 +1,41 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ProjectID": "P8614",
+    "PipelineName": "Wabash Products Pipeline",
+    "SegmentName": "East Leg",
+    "source": "U.S. Energy Information Administration petroleum products pipeline map",
+    "source_url": "https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/Petroleum_Products_Pipelines_1/FeatureServer/0",
+    "source_saved": "2026-12-23"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.712073,
+      39.007026
+     ],
+     [
+      -87.946769,
+      39.344098
+     ],
+     [
+      -88.097907,
+      39.561163
+     ],
+     [
+      -88.312201,
+      39.963656
+     ],
+     [
+      -88.323397,
+      40.07683
+     ]
+    ]
+   }
+  }
+ ]
+}

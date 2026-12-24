@@ -1,0 +1,65 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ProjectID": "P8534",
+    "PipelineName": "Colonial Pipeline",
+    "SegmentName": "Georgia to Florida Spur",
+    "source": "U.S. Census Bureau place points, 2024 gazetteer",
+    "source_url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip",
+    "source_saved": "2026-12-23"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -84.572652,
+      30.906213
+     ],
+     [
+      -84.502367,
+      30.869988
+     ],
+     [
+      -84.432136,
+      30.833725
+     ],
+     [
+      -84.361957,
+      30.797423
+     ],
+     [
+      -84.291831,
+      30.761083
+     ],
+     [
+      -84.221757,
+      30.724706
+     ],
+     [
+      -84.151736,
+      30.68829
+     ],
+     [
+      -84.081768,
+      30.651836
+     ],
+     [
+      -84.011852,
+      30.615344
+     ],
+     [
+      -83.941989,
+      30.578815
+     ],
+     [
+      -83.872178,
+      30.542248
+     ]
+    ]
+   }
+  }
+ ]
+}

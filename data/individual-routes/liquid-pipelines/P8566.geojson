@@ -1,0 +1,41 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ProjectID": "P8566",
+    "PipelineName": "Heath-Findlay Products Pipeline",
+    "SegmentName": "",
+    "source": "U.S. Energy Information Administration petroleum products pipeline map",
+    "source_url": "https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/Petroleum_Products_Pipelines_1/FeatureServer/0",
+    "source_saved": "2026-12-23"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -82.468558,
+      40.023433
+     ],
+     [
+      -82.732904,
+      40.152396
+     ],
+     [
+      -83.096146,
+      40.379751
+     ],
+     [
+      -83.261743,
+      40.709647
+     ],
+     [
+      -83.660154,
+      41.004181
+     ]
+    ]
+   }
+  }
+ ]
+}

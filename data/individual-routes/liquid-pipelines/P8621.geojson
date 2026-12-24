@@ -1,0 +1,105 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ProjectID": "P8621",
+    "PipelineName": "Wood River-Clermont Products Pipeline",
+    "SegmentName": "",
+    "source": "U.S. Energy Information Administration petroleum products pipeline map",
+    "source_url": "https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/Petroleum_Products_Pipelines_1/FeatureServer/0",
+    "source_saved": "2026-12-23"
+   },
+   "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+     [
+      [
+       -90.094846,
+       38.848494
+      ],
+      [
+       -90.048629,
+       38.866962
+      ],
+      [
+       -89.92229,
+       38.882185
+      ],
+      [
+       -89.694186,
+       38.986821
+      ],
+      [
+       -88.966534,
+       38.995363
+      ],
+      [
+       -88.854366,
+       39.035943
+      ],
+      [
+       -88.41157,
+       39.151246
+      ],
+      [
+       -88.065065,
+       39.277064
+      ],
+      [
+       -88.004299,
+       39.279487
+      ],
+      [
+       -87.912401,
+       39.331792
+      ],
+      [
+       -87.562809,
+       39.527532
+      ],
+      [
+       -87.071986,
+       39.764575
+      ],
+      [
+       -86.794887,
+       39.872471
+      ],
+      [
+       -86.615724,
+       39.923218
+      ],
+      [
+       -86.402001,
+       39.912176
+      ],
+      [
+       -86.328567,
+       39.808014
+      ]
+     ],
+     [
+      [
+       -87.717483,
+       38.997014
+      ],
+      [
+       -87.829168,
+       38.993033
+      ],
+      [
+       -87.841463,
+       39.222015
+      ],
+      [
+       -87.914212,
+       39.329094
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

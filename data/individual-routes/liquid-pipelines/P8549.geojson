@@ -1,0 +1,45 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ProjectID": "P8549",
+    "PipelineName": "Delaware City Products Pipeline",
+    "SegmentName": "",
+    "source": "U.S. Census Bureau place points, 2024 gazetteer",
+    "source_url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip",
+    "source_saved": "2026-12-23"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.594605,
+      39.573785
+     ],
+     [
+      -75.560929,
+      39.628932
+     ],
+     [
+      -75.527199,
+      39.684069
+     ],
+     [
+      -75.493415,
+      39.739195
+     ],
+     [
+      -75.459578,
+      39.794311
+     ],
+     [
+      -75.425686,
+      39.849416
+     ]
+    ]
+   }
+  }
+ ]
+}

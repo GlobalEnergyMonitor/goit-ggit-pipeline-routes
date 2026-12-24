@@ -1,0 +1,45 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ProjectID": "P8588",
+    "PipelineName": "ONEOK Refined Products System",
+    "SegmentName": "El Dorado-Denver",
+    "source": "U.S. Energy Information Administration petroleum products pipeline map",
+    "source_url": "https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/Petroleum_Products_Pipelines_1/FeatureServer/0",
+    "source_saved": "2026-12-23"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -104.813879,
+      39.760307
+     ],
+     [
+      -104.494148,
+      39.732295
+     ],
+     [
+      -100.90632,
+      38.5984
+     ],
+     [
+      -98.051098,
+      37.829254
+     ],
+     [
+      -97.372303,
+      37.817876
+     ],
+     [
+      -96.877474,
+      37.82081
+     ]
+    ]
+   }
+  }
+ ]
+}

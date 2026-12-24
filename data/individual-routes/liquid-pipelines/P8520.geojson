@@ -1,0 +1,77 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ProjectID": "P8520",
+    "PipelineName": "Buckeye Products Pipeline",
+    "SegmentName": "East Providence-Springfield",
+    "source": "U.S. Census Bureau place points, 2024 gazetteer",
+    "source_url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip",
+    "source_saved": "2026-12-23"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -71.359258,
+      41.800433
+     ],
+     [
+      -71.449669,
+      41.825096
+     ],
+     [
+      -71.540149,
+      41.849687
+     ],
+     [
+      -71.630698,
+      41.874207
+     ],
+     [
+      -71.721316,
+      41.898656
+     ],
+     [
+      -71.812004,
+      41.923033
+     ],
+     [
+      -71.90276,
+      41.947338
+     ],
+     [
+      -71.993585,
+      41.971571
+     ],
+     [
+      -72.084479,
+      41.995732
+     ],
+     [
+      -72.175442,
+      42.019821
+     ],
+     [
+      -72.266474,
+      42.043838
+     ],
+     [
+      -72.357573,
+      42.067783
+     ],
+     [
+      -72.448742,
+      42.091655
+     ],
+     [
+      -72.539978,
+      42.115454
+     ]
+    ]
+   }
+  }
+ ]
+}

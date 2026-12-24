@@ -1,0 +1,57 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ProjectID": "P8522",
+    "PipelineName": "CALNEV Products Pipeline",
+    "SegmentName": "Main Line",
+    "source": "U.S. Energy Information Administration petroleum products pipeline map",
+    "source_url": "https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/Petroleum_Products_Pipelines_1/FeatureServer/0",
+    "source_saved": "2026-12-23"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -115.051588,
+      36.254794
+     ],
+     [
+      -115.412344,
+      35.537455
+     ],
+     [
+      -115.69967,
+      35.442466
+     ],
+     [
+      -116.020935,
+      35.275382
+     ],
+     [
+      -116.389466,
+      35.080121
+     ],
+     [
+      -116.995729,
+      34.860842
+     ],
+     [
+      -117.400808,
+      34.608799
+     ],
+     [
+      -117.476514,
+      34.279575
+     ],
+     [
+      -117.335362,
+      34.06645
+     ]
+    ]
+   }
+  }
+ ]
+}
