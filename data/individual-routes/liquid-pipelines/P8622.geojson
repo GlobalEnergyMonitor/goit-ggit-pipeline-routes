@@ -1,0 +1,53 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ProjectID": "P8622",
+    "PipelineName": "Wynnewood Products Pipeline",
+    "SegmentName": "",
+    "source": "U.S. Census Bureau place points, 2024 gazetteer",
+    "source_url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip",
+    "source_saved": "2026-12-23"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -97.131848,
+      34.196507
+     ],
+     [
+      -97.136202,
+      34.260264
+     ],
+     [
+      -97.140563,
+      34.32402
+     ],
+     [
+      -97.144931,
+      34.387776
+     ],
+     [
+      -97.149305,
+      34.45153
+     ],
+     [
+      -97.153685,
+      34.515284
+     ],
+     [
+      -97.158073,
+      34.579037
+     ],
+     [
+      -97.162467,
+      34.642789
+     ]
+    ]
+   }
+  }
+ ]
+}

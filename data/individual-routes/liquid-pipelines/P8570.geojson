@@ -1,0 +1,65 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ProjectID": "P8570",
+    "PipelineName": "Kenova-Columbus Products Pipeline",
+    "SegmentName": "",
+    "source": "U.S. Energy Information Administration petroleum products pipeline map",
+    "source_url": "https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/Petroleum_Products_Pipelines_1/FeatureServer/0",
+    "source_saved": "2026-12-23"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -82.599242,
+      38.367032
+     ],
+     [
+      -82.593945,
+      38.444248
+     ],
+     [
+      -82.553825,
+      38.571588
+     ],
+     [
+      -82.469893,
+      38.663393
+     ],
+     [
+      -82.416095,
+      38.79568
+     ],
+     [
+      -82.542654,
+      38.932677
+     ],
+     [
+      -82.60141,
+      39.139097
+     ],
+     [
+      -82.584273,
+      39.599778
+     ],
+     [
+      -82.958939,
+      39.764638
+     ],
+     [
+      -83.095479,
+      39.820822
+     ],
+     [
+      -83.118696,
+      39.962369
+     ]
+    ]
+   }
+  }
+ ]
+}

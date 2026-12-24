@@ -1,0 +1,33 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ProjectID": "P8600",
+    "PipelineName": "Robinson-Mount Vernon Products Pipeline",
+    "SegmentName": "",
+    "source": "U.S. Energy Information Administration petroleum products pipeline map",
+    "source_url": "https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/Petroleum_Products_Pipelines_1/FeatureServer/0",
+    "source_saved": "2026-12-23"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.944536,
+      37.923568
+     ],
+     [
+      -87.702111,
+      38.70937
+     ],
+     [
+      -87.717954,
+      39.002812
+     ]
+    ]
+   }
+  }
+ ]
+}

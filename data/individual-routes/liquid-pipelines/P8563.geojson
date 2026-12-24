@@ -1,0 +1,81 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ProjectID": "P8563",
+    "PipelineName": "Harbor Products Pipeline",
+    "SegmentName": "",
+    "source": "U.S. Energy Information Administration petroleum products pipeline map",
+    "source_url": "https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/Petroleum_Products_Pipelines_1/FeatureServer/0",
+    "source_saved": "2026-12-23"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.180776,
+      39.822758
+     ],
+     [
+      -75.158254,
+      39.821348
+     ],
+     [
+      -75.104023,
+      39.852047
+     ],
+     [
+      -75.01102,
+      39.876131
+     ],
+     [
+      -74.864116,
+      39.996132
+     ],
+     [
+      -74.660175,
+      40.151615
+     ],
+     [
+      -74.640667,
+      40.271949
+     ],
+     [
+      -74.474488,
+      40.420162
+     ],
+     [
+      -74.466062,
+      40.438974
+     ],
+     [
+      -74.411636,
+      40.488389
+     ],
+     [
+      -74.324447,
+      40.536921
+     ],
+     [
+      -74.276146,
+      40.550685
+     ],
+     [
+      -74.261009,
+      40.595447
+     ],
+     [
+      -74.238398,
+      40.602565
+     ],
+     [
+      -74.240326,
+      40.607578
+     ]
+    ]
+   }
+  }
+ ]
+}

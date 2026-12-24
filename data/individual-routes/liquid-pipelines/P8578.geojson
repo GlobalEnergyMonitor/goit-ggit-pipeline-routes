@@ -1,0 +1,89 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ProjectID": "P8578",
+    "PipelineName": "Medicine Bow Products Pipeline",
+    "SegmentName": "",
+    "source": "U.S. Energy Information Administration petroleum products pipeline map",
+    "source_url": "https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/Petroleum_Products_Pipelines_1/FeatureServer/0",
+    "source_saved": "2026-12-23"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -107.112092,
+      41.776827
+     ],
+     [
+      -106.959176,
+      41.754862
+     ],
+     [
+      -106.861725,
+      41.739832
+     ],
+     [
+      -106.698622,
+      41.686299
+     ],
+     [
+      -106.391081,
+      41.697285
+     ],
+     [
+      -106.073873,
+      41.52239
+     ],
+     [
+      -105.983257,
+      41.438339
+     ],
+     [
+      -105.711786,
+      41.330784
+     ],
+     [
+      -105.601709,
+      41.247419
+     ],
+     [
+      -105.545043,
+      41.158535
+     ],
+     [
+      -105.475192,
+      41.149624
+     ],
+     [
+      -105.34709,
+      41.099923
+     ],
+     [
+      -105.271252,
+      41.00085
+     ],
+     [
+      -104.945325,
+      40.663902
+     ],
+     [
+      -104.918655,
+      39.999662
+     ],
+     [
+      -104.887297,
+      39.875462
+     ],
+     [
+      -104.910314,
+      39.83673
+     ]
+    ]
+   }
+  }
+ ]
+}

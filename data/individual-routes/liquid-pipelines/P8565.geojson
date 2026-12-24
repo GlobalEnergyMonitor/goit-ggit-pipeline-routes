@@ -1,0 +1,49 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ProjectID": "P8565",
+    "PipelineName": "Heath-Dayton Products Pipeline",
+    "SegmentName": "",
+    "source": "U.S. Energy Information Administration petroleum products pipeline map",
+    "source_url": "https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/Petroleum_Products_Pipelines_1/FeatureServer/0",
+    "source_saved": "2026-12-23"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -84.160217,
+      39.785681
+     ],
+     [
+      -84.053707,
+      39.851157
+     ],
+     [
+      -83.649779,
+      39.891275
+     ],
+     [
+      -83.314236,
+      40.009717
+     ],
+     [
+      -83.118331,
+      40.069627
+     ],
+     [
+      -82.6387,
+      40.082397
+     ],
+     [
+      -82.470091,
+      40.035555
+     ]
+    ]
+   }
+  }
+ ]
+}

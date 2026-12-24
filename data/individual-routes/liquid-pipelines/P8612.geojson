@@ -1,0 +1,69 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ProjectID": "P8612",
+    "PipelineName": "Twin Oaks-Newark Products Pipeline",
+    "SegmentName": "",
+    "source": "U.S. Energy Information Administration petroleum products pipeline map",
+    "source_url": "https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/Petroleum_Products_Pipelines_1/FeatureServer/0",
+    "source_saved": "2026-12-23"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.425686,
+      39.849416
+     ],
+     [
+      -75.476437,
+      40.053527
+     ],
+     [
+      -75.032097,
+      40.190104
+     ],
+     [
+      -74.822006,
+      40.294653
+     ],
+     [
+      -74.650017,
+      40.335657
+     ],
+     [
+      -74.482573,
+      40.513735
+     ],
+     [
+      -74.342696,
+      40.614194
+     ],
+     [
+      -74.285211,
+      40.655179
+     ],
+     [
+      -74.190405,
+      40.711803
+     ],
+     [
+      -74.161132,
+      40.714759
+     ],
+     [
+      -74.132668,
+      40.708847
+     ],
+     [
+      -74.121856,
+      40.728994
+     ]
+    ]
+   }
+  }
+ ]
+}

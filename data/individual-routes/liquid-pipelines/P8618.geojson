@@ -1,0 +1,85 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ProjectID": "P8618",
+    "PipelineName": "Whiting-Twin Cities Products Pipeline",
+    "SegmentName": "",
+    "source": "U.S. Energy Information Administration petroleum products pipeline map",
+    "source_url": "https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/Petroleum_Products_Pipelines_1/FeatureServer/0",
+    "source_saved": "2026-12-23"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -93.198196,
+      45.021423
+     ],
+     [
+      -92.957227,
+      45.030079
+     ],
+     [
+      -92.699277,
+      44.439644
+     ],
+     [
+      -92.692111,
+      44.219245
+     ],
+     [
+      -92.512979,
+      43.713845
+     ],
+     [
+      -91.68897,
+      42.763844
+     ],
+     [
+      -90.789287,
+      42.482589
+     ],
+     [
+      -90.327563,
+      42.410391
+     ],
+     [
+      -89.353082,
+      42.070893
+     ],
+     [
+      -88.567685,
+      41.632607
+     ],
+     [
+      -88.120744,
+      41.44356
+     ],
+     [
+      -87.848378,
+      41.42297
+     ],
+     [
+      -87.600749,
+      41.464388
+     ],
+     [
+      -87.519718,
+      41.509676
+     ],
+     [
+      -87.491504,
+      41.57022
+     ],
+     [
+      -87.486975,
+      41.667817
+     ]
+    ]
+   }
+  }
+ ]
+}

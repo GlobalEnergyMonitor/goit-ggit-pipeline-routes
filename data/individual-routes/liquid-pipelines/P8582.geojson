@@ -1,0 +1,33 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ProjectID": "P8582",
+    "PipelineName": "Newcastle-Mule Creek Junction Products Pipeline",
+    "SegmentName": "",
+    "source": "U.S. Energy Information Administration petroleum products pipeline map",
+    "source_url": "https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/Petroleum_Products_Pipelines_1/FeatureServer/0",
+    "source_saved": "2026-12-23"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -104.213903,
+      43.848521
+     ],
+     [
+      -104.163282,
+      43.514009
+     ],
+     [
+      -104.054599,
+      43.302075
+     ]
+    ]
+   }
+  }
+ ]
+}

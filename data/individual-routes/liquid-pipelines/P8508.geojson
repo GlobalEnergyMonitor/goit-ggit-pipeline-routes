@@ -1,0 +1,57 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ProjectID": "P8508",
+    "PipelineName": "Artesia-Roswell Products Pipeline",
+    "SegmentName": "",
+    "source": "U.S. Census Bureau place points, 2024 gazetteer",
+    "source_url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip",
+    "source_saved": "2026-12-23"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -104.42457,
+      32.852173
+     ],
+     [
+      -104.437605,
+      32.917339
+     ],
+     [
+      -104.45066,
+      32.982503
+     ],
+     [
+      -104.463734,
+      33.047664
+     ],
+     [
+      -104.476827,
+      33.112824
+     ],
+     [
+      -104.489939,
+      33.177982
+     ],
+     [
+      -104.503071,
+      33.243137
+     ],
+     [
+      -104.516222,
+      33.308291
+     ],
+     [
+      -104.529393,
+      33.373442
+     ]
+    ]
+   }
+  }
+ ]
+}
