@@ -1,0 +1,37 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ProjectID": "P8628",
+    "PipelineName": "Berne\u2013Natrium NGL Pipeline",
+    "SegmentName": "",
+    "source": "U.S. Census Bureau place points, 2024 gazetteer",
+    "source_url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip",
+    "source_saved": "2026-12-24"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -81.13,
+      39.71
+     ],
+     [
+      -81.040043,
+      39.726736
+     ],
+     [
+      -80.950043,
+      39.743403
+     ],
+     [
+      -80.86,
+      39.76
+     ]
+    ]
+   }
+  }
+ ]
+}

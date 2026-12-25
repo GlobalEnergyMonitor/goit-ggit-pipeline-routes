@@ -1,0 +1,45 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ProjectID": "P8660",
+    "PipelineName": "Hickory Bend\u2013Kensington NGL Pipeline",
+    "SegmentName": "",
+    "source": "U.S. Census Bureau place points, 2024 gazetteer",
+    "source_url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip",
+    "source_saved": "2026-12-24"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -80.558322,
+      40.965546
+     ],
+     [
+      -80.632859,
+      40.920533
+     ],
+     [
+      -80.707296,
+      40.875472
+     ],
+     [
+      -80.781631,
+      40.830363
+     ],
+     [
+      -80.855866,
+      40.785206
+     ],
+     [
+      -80.93,
+      40.74
+     ]
+    ]
+   }
+  }
+ ]
+}

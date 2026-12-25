@@ -1,0 +1,53 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ProjectID": "P8669",
+    "PipelineName": "Lake Charles PGP Propylene Pipeline",
+    "SegmentName": "",
+    "source": "U.S. Census Bureau place points, 2024 gazetteer",
+    "source_url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip",
+    "source_saved": "2026-12-24"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -93.754548,
+      30.123528
+     ],
+     [
+      -93.676926,
+      30.13445
+     ],
+     [
+      -93.599286,
+      30.145327
+     ],
+     [
+      -93.52163,
+      30.156158
+     ],
+     [
+      -93.443956,
+      30.166942
+     ],
+     [
+      -93.366266,
+      30.177681
+     ],
+     [
+      -93.288559,
+      30.188373
+     ],
+     [
+      -93.210835,
+      30.19902
+     ]
+    ]
+   }
+  }
+ ]
+}
