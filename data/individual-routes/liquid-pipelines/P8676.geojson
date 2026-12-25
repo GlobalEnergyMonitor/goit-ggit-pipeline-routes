@@ -1,0 +1,85 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ProjectID": "P8676",
+    "PipelineName": "Majorsville\u2013Houston Ethane Pipeline",
+    "SegmentName": "",
+    "source": "FracTracker Alliance map of MarkWest lines in Ohio, Pennsylvania and West Virginia",
+    "source_url": "https://services.arcgis.com/jDGuO8tYggdCCnUJ/arcgis/rest/services/MarkWest_Appalachia_OH,_PA,_and_WV_Pipeline_Proposals/FeatureServer/0",
+    "source_saved": "2026-12-24"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -80.389976,
+      40.283267
+     ],
+     [
+      -80.414695,
+      40.239737
+     ],
+     [
+      -80.441315,
+      40.204893
+     ],
+     [
+      -80.458428,
+      40.175843
+     ],
+     [
+      -80.473639,
+      40.168579
+     ],
+     [
+      -80.483147,
+      40.1555
+     ],
+     [
+      -80.486949,
+      40.13079
+     ],
+     [
+      -80.485048,
+      40.088617
+     ],
+     [
+      -80.490752,
+      40.069704
+     ],
+     [
+      -80.500259,
+      40.047874
+     ],
+     [
+      -80.519274,
+      40.037684
+     ],
+     [
+      -80.523077,
+      40.020212
+     ],
+     [
+      -80.52688,
+      39.995453
+     ],
+     [
+      -80.532584,
+      39.986713
+     ],
+     [
+      -80.54019,
+      39.979428
+     ],
+     [
+      -80.546369,
+      39.941899
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ProjectID": "P8675",
+    "PipelineName": "Majorsville\u2013Hopedale NGL Pipeline",
+    "SegmentName": "",
+    "source": "U.S. government hydrocarbon gas liquids pipeline map",
+    "source_url": "https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/Hydrocarbon_Gas_Liquids_Pipelines_1/FeatureServer/0",
+    "source_saved": "2026-12-24"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -80.936242,
+      40.332944
+     ],
+     [
+      -80.920093,
+      40.286311
+     ],
+     [
+      -80.710411,
+      40.171365
+     ],
+     [
+      -80.677254,
+      40.163653
+     ],
+     [
+      -80.65563,
+      40.130595
+     ],
+     [
+      -80.62824,
+      40.126186
+     ],
+     [
+      -80.609499,
+      39.979425
+     ],
+     [
+      -80.618149,
+      39.97832
+     ],
+     [
+      -80.612383,
+      39.955118
+     ],
+     [
+      -80.519217,
+      39.962199
+     ],
+     [
+      -80.5218,
+      39.96291
+     ]
+    ]
+   }
+  }
+ ]
+}

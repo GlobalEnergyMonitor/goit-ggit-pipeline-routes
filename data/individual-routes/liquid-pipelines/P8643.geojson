@@ -1,0 +1,77 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ProjectID": "P8643",
+    "PipelineName": "Choctaw Ethylene Pipeline",
+    "SegmentName": "",
+    "source": "U.S. Census Bureau place points, 2024 gazetteer",
+    "source_url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip",
+    "source_saved": "2026-12-24"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -91.133166,
+      30.440443
+     ],
+     [
+      -91.170287,
+      30.442144
+     ],
+     [
+      -91.20741,
+      30.443835
+     ],
+     [
+      -91.23554,
+      30.406688
+     ],
+     [
+      -91.263648,
+      30.369535
+     ],
+     [
+      -91.253726,
+      30.326346
+     ],
+     [
+      -91.243812,
+      30.283156
+     ],
+     [
+      -91.172077,
+      30.269199
+     ],
+     [
+      -91.100363,
+      30.255202
+     ],
+     [
+      -91.064385,
+      30.201835
+     ],
+     [
+      -91.028445,
+      30.148457
+     ],
+     [
+      -90.992544,
+      30.095069
+     ],
+     [
+      -90.921685,
+      30.056875
+     ],
+     [
+      -90.850881,
+      30.018643
+     ]
+    ]
+   }
+  }
+ ]
+}

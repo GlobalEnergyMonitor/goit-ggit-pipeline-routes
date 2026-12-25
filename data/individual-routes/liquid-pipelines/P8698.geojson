@@ -1,0 +1,69 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ProjectID": "P8698",
+    "PipelineName": "Ohio Valley Ethane Pipeline",
+    "SegmentName": "",
+    "source": "U.S. government hydrocarbon gas liquids pipeline map",
+    "source_url": "https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/Hydrocarbon_Gas_Liquids_Pipelines_1/FeatureServer/0",
+    "source_saved": "2026-12-24"
+   },
+   "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+     [
+      [
+       -80.79483,
+       39.91391
+      ],
+      [
+       -80.76461,
+       39.888125
+      ],
+      [
+       -80.733793,
+       39.868828
+      ],
+      [
+       -80.6933,
+       39.873774
+      ],
+      [
+       -80.588377,
+       39.87737
+      ]
+     ],
+     [
+      [
+       -80.585311,
+       39.878465
+      ],
+      [
+       -80.520193,
+       39.960448
+      ],
+      [
+       -80.468708,
+       40.038806
+      ],
+      [
+       -80.450556,
+       40.121682
+      ],
+      [
+       -80.314728,
+       40.260873
+      ],
+      [
+       -80.25361,
+       40.26361
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

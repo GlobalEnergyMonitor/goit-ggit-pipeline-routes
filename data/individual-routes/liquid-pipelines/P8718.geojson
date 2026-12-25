@@ -1,0 +1,61 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ProjectID": "P8718",
+    "PipelineName": "Stateline\u2013Riverview NGL Pipeline",
+    "SegmentName": "",
+    "source": "U.S. Census Bureau place points, 2024 gazetteer",
+    "source_url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip",
+    "source_saved": "2026-12-24"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -103.94,
+      48.23
+     ],
+     [
+      -103.966924,
+      48.167805
+     ],
+     [
+      -103.993783,
+      48.105604
+     ],
+     [
+      -104.020577,
+      48.043395
+     ],
+     [
+      -104.047307,
+      47.98118
+     ],
+     [
+      -104.073973,
+      47.918958
+     ],
+     [
+      -104.100575,
+      47.856728
+     ],
+     [
+      -104.127113,
+      47.794492
+     ],
+     [
+      -104.153588,
+      47.73225
+     ],
+     [
+      -104.18,
+      47.67
+     ]
+    ]
+   }
+  }
+ ]
+}

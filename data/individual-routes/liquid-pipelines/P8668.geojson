@@ -1,0 +1,57 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ProjectID": "P8668",
+    "PipelineName": "Ladder Creek NGL Pipeline",
+    "SegmentName": "",
+    "source": "U.S. Census Bureau place points, 2024 gazetteer",
+    "source_url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip",
+    "source_saved": "2026-12-24"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -102.35203,
+      38.819202
+     ],
+     [
+      -102.328494,
+      38.880944
+     ],
+     [
+      -102.304917,
+      38.94268
+     ],
+     [
+      -102.281299,
+      39.004411
+     ],
+     [
+      -102.25764,
+      39.066137
+     ],
+     [
+      -102.23394,
+      39.127857
+     ],
+     [
+      -102.210198,
+      39.189571
+     ],
+     [
+      -102.186415,
+      39.25128
+     ],
+     [
+      -102.16259,
+      39.312984
+     ]
+    ]
+   }
+  }
+ ]
+}

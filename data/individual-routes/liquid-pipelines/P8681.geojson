@@ -1,0 +1,57 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ProjectID": "P8681",
+    "PipelineName": "MBTC NGL Pipeline",
+    "SegmentName": "",
+    "source": "U.S. Census Bureau place points, 2024 gazetteer",
+    "source_url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip",
+    "source_saved": "2026-12-24"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -94.874713,
+      29.849964
+     ],
+     [
+      -94.849784,
+      29.799981
+     ],
+     [
+      -94.82488,
+      29.749993
+     ],
+     [
+      -94.8,
+      29.7
+     ],
+     [
+      -94.810013,
+      29.633335
+     ],
+     [
+      -94.820013,
+      29.566668
+     ],
+     [
+      -94.83,
+      29.5
+     ],
+     [
+      -94.861358,
+      29.466862
+     ],
+     [
+      -94.892695,
+      29.433717
+     ]
+    ]
+   }
+  }
+ ]
+}
