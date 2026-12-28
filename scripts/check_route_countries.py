@@ -64,7 +64,7 @@ CACHE = Path.home() / ".cache" / "gem-route-qc"
 SHEET_ID = "1foPLE6K-uqFlaYgLPAUxzeXfDO5wOOqE7tibNHeqTek"
 DB_TABS = {  # fuel folder -> tab title
     "gas-pipelines": "Gas pipelines",
-    "liquid-pipelines": "Oil/NGL pipelines",
+    "liquid-pipelines": "Liquid pipelines",
 }
 GWS_ENV = {
     "GOOGLE_WORKSPACE_CLI_CONFIG_DIR": str(Path.home() / ".config" / "gws-gem"),
